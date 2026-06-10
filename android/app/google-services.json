@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "600554065301",
+    "project_id": "rotary-club-ploubalay-mmsavs",
+    "storage_bucket": "rotary-club-ploubalay-mmsavs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600554065301:android:50659c7a6b29d5fcb63a9c",
+        "android_client_info": {
+          "package_name": "com.mycompany.rotaryclubploubalay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "600554065301-ariet0ah0v7lfg7m6cgkoek1ue8vb2og.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.rotaryclubploubalay",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "600554065301-s9hnt149lv70fh4gik03i1issf2japqf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9aAkYj1sT4ye6fgnMdl7ewW1rqswBvNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "600554065301-s9hnt149lv70fh4gik03i1issf2japqf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "600554065301-4haounmbiig99su9g0db731a746qfncm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.rotaryclubploubalay"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
